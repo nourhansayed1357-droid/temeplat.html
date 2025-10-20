@@ -1,0 +1,393 @@
+/* ===== Google Font (اختياري) ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* ===== متغيرات عامة ===== */
+:root {
+  --gradient: linear-gradient(to right, #e2336b, #fcac46);
+  --bg-color: #ffffff;
+  --sidebar-bg: #e8e7e6;
+  --text-color: #000;
+}
+
+/* ===== إعدادات الصفحة ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-color);
+}
+
+.container {
+  display: flex;
+}
+
+/* ===== Sidebar ===== */
+.sideber {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 210px;
+  height: 100vh;
+  background: var(--sidebar-bg);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* ===== Logo ===== */
+.logo img {
+  width: 140px;
+  margin: 10px auto;
+  display: block;
+}
+
+/* ===== Profile ===== */
+.profile-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #e2336b;
+  margin: 0 auto;
+}
+
+.profile-img img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.name {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.name h1 {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+
+.name img {
+  width: 20px;
+  margin-left: 5px;
+}
+
+.sideber span {
+  display: block;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== About (Posts/Followers/Following) ===== */
+.about {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.about h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.about span {
+  font-size: 0.85rem;
+  color: #333;
+}
+
+/* ===== Menu ===== */
+.menu {
+  margin-top: 1.5rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000;
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.menu a i {
+  margin-right: 12px;
+  font-size: 18px;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #e2336b;
+}
+
+/* ===== Main Content ===== */
+.home {
+  margin-left: 230px;
+  flex: 1;
+  padding: 20px;
+  background: #fff;
+}
+
+/* ===== Header (Search + Buttons) ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  padding: 8px 12px;
+  width: 250px;
+}
+
+.search i {
+  color: #999;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  margin-left: 8px;
+  flex: 1;
+}
+
+/* ===== Header Content ===== */
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-content i {
+  font-size: 20px;
+  color: #000;
+  cursor: pointer;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  background: var(--gradient);
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn i {
+  margin-right: 8px;
+}
+
+/* ===== Stories Section ===== */
+.stories-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.stories-title h3 {
+  font-size: 1.5rem;
+}
+
+.stories {
+  display: flex;
+  gap: 15px;
+  margin-top: 1rem;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.stories::-webkit-scrollbar {
+  height: 5px;
+}
+
+.stories::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.stories-img {
+  flex: 0 0 auto;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #e2336b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stories-img img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ===== Feed Section ===== */
+.feed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.feed h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.feed-text {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.feed-text h2 {
+  font-size: 1rem;
+  color: #e2336b;
+}
+
+.feed-text span {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ===== Posts ===== */
+.main-posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  gap: 20px;
+  margin-top: 1.5rem;
+}
+
+.post-box {
+  width: 100%;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.post-box img {
+  width: 909px;
+  height: auto;
+  border-radius: 10
+  
+  px;
+  object-fit: cover;
+}
+
+.post-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.post-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.post-img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #e2336b;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+
+}
+
+.post-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-profile h3 {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.likes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.likes i {
+  font-size: 18px;
+  color: #e2336b;
+  cursor: pointer;
+}
+
+.likes span {
+  font-size: 0.9rem;
+  color: #333;
+}
+.POST{
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 40 PX;
+padding: 40px;
+}    
+.post {
+      background: var(--card);
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .post-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+    }
+    .avatar img {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .user-name {
+      font-weight: bold;
+      font-size: 13px;
+    }
+    video {
+      width:900px;
+      height: auto;
+      object-fit: cover;
+      display: block;
+      background: #000;
+    }
+    .post-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .icons span {
+      margin-right: 10px;
+    }
